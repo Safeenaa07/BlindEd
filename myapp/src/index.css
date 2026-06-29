@@ -1,0 +1,95 @@
+/* Full background */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Center container */
+.container {
+  text-align: center;
+  width: 90%;
+  max-width: 450px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 1.5s ease;
+}
+
+/* Title */
+.title {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Subtitle */
+.subtitle {
+  color: #eef;
+  margin-top: -10px;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+/* Message box */
+.msg {
+  padding: 15px;
+  font-size: 1.2rem;
+  background: rgba(255, 255, 255, 0.3);
+  color: #222;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* Buttons */
+.btn {
+  width: 80%;
+  padding: 15px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s ease;
+  font-weight: bold;
+}
+
+.speak {
+  background: #ff7eb3;
+}
+
+.listen {
+  background: #00c9a7;
+}
+
+.quiz {
+  background: #ffd700;
+  color: #333;
+}
+
+/* Hover effects */
+.btn:hover {
+  transform: scale(1.06);
+  filter: brightness(1.1);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
